@@ -1,0 +1,26 @@
+  <section>
+    <h2>Il Ricevimento</h2>
+    <p>Dettagli sul luogo del ricevimento.</p>
+    <div class="links">
+      <a href="LINK_RICEVIMENTO" target="_blank">✨ Link al Ricevimento</a>
+    </div>
+  </section>
+
+  <section>
+    <h2>Regalo / IBAN</h2>
+    <p>Se desideri farci un regalo, ecco il nostro IBAN:</p>
+    <p style="font-size:1.2rem; font-weight:bold; color:#a24c6c;">IBAN: IT00X0000000000000000000000</p>
+  </section>
+
+  <section class="gallery">
+    <h2>Alcune nostre foto</h2>
+    <p>Carica qui qualche foto significativa di voi due.</p>
+    <img src="FOTO1.jpg" alt="Foto 1" />
+    <img src="FOTO2.jpg" alt="Foto 2" />
+  </section>
+
+  <footer>
+    Con amore, [Nome] & [Nome] — © 2025
+  </footer>
+</body>
+</html>
